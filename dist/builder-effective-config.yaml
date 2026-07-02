@@ -1,0 +1,10 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.soheil.browser
+productName: سهیل بین
+win:
+  target: nsis
+  icon: icon.ico
+files: []
+electronVersion: 28.3.3
